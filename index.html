@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#FFFFFF" />
+  <meta name="theme-color" content="#102A23" />
   <title>PushOK — Minimalist Network Client</title>
   <meta name="description" content="Clean, native network tunnel client for iOS and Android. Bring your own configuration URL. No built-in servers, zero traffic logs." />
   <link rel="icon" type="image/png" href="/favicon.png" />
@@ -57,27 +57,28 @@
     .d4 { animation-delay: 0.30s; }
     .d5 { animation-delay: 0.38s; }
 
-    header { border-bottom: 1px solid #F1F3F4; background: #FFFFFF; position: sticky; top: 0; z-index: 30; }
+    header {
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(135deg, #102A23 0%, #0A1E18 100%);
+      color: #FFFFFF; position: sticky; top: 0; z-index: 30;
+    }
     .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.3px; color: #FFFFFF; }
     .brand-mark {
       width: 36px; height: 36px; flex-shrink: 0; display: grid; place-items: center;
       transition: transform 0.25s var(--ease-out);
     }
-    .brand-mark img {
-      width: 100%; height: 100%; object-fit: contain; display: block;
-      filter: drop-shadow(0 1px 4px rgba(16,42,35,0.24));
-    }
+    .brand-mark img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .logo:hover .brand-mark { transform: scale(1.06); }
-    .nav-r { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
+    .nav-r { display: flex; align-items: center; gap: 22px; font-size: 14px; color: rgba(255,255,255,0.74); }
     .nav-r a { transition: color 0.15s; }
-    .nav-r a:hover { color: var(--text); }
+    .nav-r a:hover { color: #FFFFFF; }
     .lang-btn {
-      padding: 6px 11px; border-radius: 8px; border: 1px solid var(--border);
-      background: #FFF; color: var(--text); font-size: 12.5px; font-weight: 600; cursor: pointer;
+      padding: 6px 11px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.08); color: #FFFFFF; font-size: 12.5px; font-weight: 600; cursor: pointer;
       transition: background 0.15s, border-color 0.15s;
     }
-    .lang-btn:hover { background: var(--surface); border-color: #D5D9DF; }
+    .lang-btn:hover { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.3); }
 
     .hero { padding: 56px 0 44px; display: flex; align-items: center; justify-content: space-between; gap: 48px; }
     .hero-left { flex: 1; min-width: 0; max-width: 560px; }

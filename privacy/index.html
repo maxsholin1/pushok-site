@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PushOK</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+    body { background: #FFF; color: #111827; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif; line-height: 1.65; }
+    a { color: #047857; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 40px 24px 72px; }
+    .back { display: inline-block; font-size: 14px; font-weight: 600; margin-bottom: 24px; }
+    h1 { font-size: 34px; font-weight: 700; letter-spacing: -1px; }
+    .date { margin-top: 6px; font-size: 13.5px; color: #6B7280; }
+    h2 { margin-top: 28px; font-size: 19px; font-weight: 600; }
+    p, li { margin-top: 10px; font-size: 15px; color: #374151; }
+    ul { padding-left: 20px; }
+    .box { margin-top: 20px; padding: 16px 18px; border-radius: 14px; background: #F8F9FA; border: 1px solid #ECEEF0; font-size: 14.5px; color: #1F2937; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">← PushOK</a>
+    <h1>Privacy Policy</h1>
+    <div class="date">Effective Date: December 28, 2026</div>
+
+    <div class="box">
+      <strong>Summary:</strong> PushOK is an independent network configuration client. We do not operate VPN servers, do not log your browsing history or traffic, and do not include advertising or third-party analytics SDKs.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <ul>
+      <li>We do not collect, inspect, store, or share your network traffic, DNS queries, visited websites, IP addresses, or connection timestamps.</li>
+      <li>We do not integrate third-party advertising networks, behavioral trackers, or telemetry SDKs.</li>
+    </ul>
+
+    <h2>2. Technical Data Transmitted to User-Configured Endpoints</h2>
+    <p>When you import or refresh a configuration subscription URL that you provide, the app sends standard HTTP request headers directly to your chosen configuration server:</p>
+    <ul>
+      <li>An app-generated random device identifier (stored locally in iOS Keychain / Android Keystore, excluded from cloud backups) if required by your subscription provider for device slot management;</li>
+      <li>Device operating system name, OS version, device model, and PushOK app version so the server can deliver a compatible configuration format.</li>
+    </ul>
+    <p>This technical metadata is transmitted solely to the subscription URL you explicitly add and is never sent to PushOK or third parties.</p>
+
+    <h2>3. Local Storage &amp; Security</h2>
+    <p>Imported configuration URLs and profiles are stored locally on your device using platform-encrypted storage and excluded from cloud backups. Diagnostic logs (if manually exported by you for troubleshooting) are automatically scrubbed of subscription URLs, credentials, and device identifiers.</p>
+
+    <h2>4. VPN System Permissions</h2>
+    <p>PushOK uses Apple Network Extension (<code>NEPacketTunnelProvider</code>) on iOS and Android <code>VpnService</code> to create an encrypted device-level network tunnel strictly to the server endpoints defined in your imported configuration.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:support@pushok.app">support@pushok.app</a>.</p>
+  </div>
+</body>
+</html>

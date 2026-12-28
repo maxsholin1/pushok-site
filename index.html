@@ -61,11 +61,13 @@
     .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
     .brand-mark {
-      width: 32px; height: 32px; border-radius: 9px; overflow: hidden; flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(16,42,35,0.18);
+      width: 36px; height: 36px; flex-shrink: 0; display: grid; place-items: center;
       transition: transform 0.25s var(--ease-out);
     }
-    .brand-mark img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .brand-mark img {
+      width: 100%; height: 100%; object-fit: contain; display: block;
+      filter: drop-shadow(0 1px 4px rgba(16,42,35,0.24));
+    }
     .logo:hover .brand-mark { transform: scale(1.06); }
     .nav-r { display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--muted); }
     .nav-r a { transition: color 0.15s; }
@@ -126,6 +128,8 @@
     .ph-sb { display: flex; justify-content: space-between; align-items: center; font-size: 10.5px; font-weight: 600; opacity: 0.92; position: relative; padding: 0 2px; }
     .ph-isl { width: 68px; height: 18px; border-radius: 10px; background: #000; position: absolute; left: 50%; transform: translateX(-50%); }
     .ph-hdr { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; font-weight: 700; font-size: 13px; }
+    .ph-brand { display: inline-flex; align-items: center; gap: 6px; }
+    .ph-brand img { width: 22px; height: 22px; object-fit: contain; display: block; }
     .ph-add { font-size: 10px; font-weight: 500; padding: 4px 9px; border-radius: 99px; background: rgba(255,255,255,0.12); }
 
     .ph-btn-wrap { position: relative; width: 86px; height: 86px; margin: 22px auto 0; }
@@ -216,7 +220,7 @@
   <header>
     <div class="wrap nav">
       <a class="logo" href="/">
-        <span class="brand-mark"><img src="/icon-192.png" alt="PushOK" /></span>
+        <span class="brand-mark"><img src="/logo-transparent.png" alt="PushOK" /></span>
         PushOK
       </a>
       <div class="nav-r">
@@ -256,7 +260,7 @@
           <div class="ph-screen" id="phScreen">
             <div class="ph-top">
               <div class="ph-sb"><span>9:41</span><div class="ph-isl"></div><span>5G</span></div>
-              <div class="ph-hdr"><span>PushOK</span><span class="ph-add" data-i18n="ph_add">+ Link</span></div>
+              <div class="ph-hdr"><span class="ph-brand"><img src="/logo-transparent.png" alt="" />PushOK</span><span class="ph-add" data-i18n="ph_add">+ Link</span></div>
               <div class="ph-btn-wrap">
                 <div class="ph-pulse"></div>
                 <button class="ph-btn" id="phPower" type="button" aria-label="Toggle demo connection">

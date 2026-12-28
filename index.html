@@ -101,7 +101,10 @@
     .disc { margin-top: 16px; font-size: 12.5px; color: var(--subtle); line-height: 1.45; }
 
     /* Interactive Phone Mockup (zero edge bleed on iOS Safari) */
-    .ph-wrap { flex-shrink: 0; animation: floatSlow 6s ease-in-out infinite; }
+    .ph-wrap { flex-shrink: 0; }
+    @media (min-width: 761px) {
+      .ph-bezel { animation: floatSlow 6s ease-in-out infinite; }
+    }
     .ph-bezel {
       width: 274px; max-width: 100%; padding: 7px; border-radius: 44px;
       background: #141817;
@@ -191,7 +194,7 @@
       .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
       .btn { padding: 0 12px; font-size: 14px; }
       .btn-primary { grid-column: 1 / -1; }
-      .ph-wrap { align-self: center; animation: none; }
+      .ph-wrap { align-self: center; }
       .ph-bezel { width: 262px; }
       .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 6px 0 36px; }
       .g-card { padding: 15px; }
